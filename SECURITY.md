@@ -5,14 +5,14 @@
 Only the latest version of PixelPerch gets fixes, on GitHub and in the
 Microsoft Store. Installed copies update themselves, so please check that a
 problem is still there in the
-[latest release](https://github.com/Rover1218/PixelPerch/releases/latest).
+[latest release](https://github.com/vortexdevworks/PixelPerch/releases/latest).
 
 ## Reporting a problem
 
 Please **don't** open a public issue for a security problem.
 
 Report it privately instead:
-[Security → Report a vulnerability](https://github.com/Rover1218/PixelPerch/security/advisories/new).
+[Security → Report a vulnerability](https://github.com/vortexdevworks/PixelPerch/security/advisories/new).
 Only the maintainer can see it.
 
 Please include:

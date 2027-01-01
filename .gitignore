@@ -5,3 +5,5 @@
 *.pfx
 /dist
 __pycache__/
+*.log
+userinit-yedek.txt

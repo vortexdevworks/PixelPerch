@@ -1,3 +1,6 @@
+> Bu proje, Rover1218’in [PixelPerch](https://github.com/Rover1218/PixelPerch) projesinin değiştirilmiş, resmi olmayan bir sürümüdür (MIT).
+> This is a modified, unofficial version of [PixelPerch](https://github.com/Rover1218/PixelPerch) by Rover1218.
+
 <div align="center">
 
 <img src="package/content/Assets/logo.png" width="88" alt="PixelPerch's logo">
@@ -6,14 +9,13 @@
 
 **A Dynamic Island, a glass dock, and its own Start, Search and Alt+Tab for Windows 11 and 10.<br>One 3 MB file, written in Rust.**
 
-[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)
-[![Stars](https://img.shields.io/github/stars/Rover1218/PixelPerch?style=flat&color=EAB308)](https://github.com/Rover1218/PixelPerch/stargazers)
+[![Latest release](https://img.shields.io/github/v/release/vortexdevworks/PixelPerch)](https://github.com/vortexdevworks/PixelPerch/releases/latest)
+[![Stars](https://img.shields.io/github/stars/vortexdevworks/PixelPerch?style=flat&color=EAB308)](https://github.com/vortexdevworks/PixelPerch/stargazers)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 ![Windows 11 and 10, x64 and ARM64](https://img.shields.io/badge/Windows-11%20%7C%2010%20%C2%B7%20x64%20%7C%20ARM64-0078D4)
-[![Discord](https://img.shields.io/badge/Discord-join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/wv94T8DtTW)
-[![CodeRabbit reviews](https://img.shields.io/coderabbit/prs/github/Rover1218/PixelPerch?label=CodeRabbit%20reviews&color=FF570A)](https://www.coderabbit.ai)
+[![CodeRabbit reviews](https://img.shields.io/coderabbit/prs/github/vortexdevworks/PixelPerch?label=CodeRabbit%20reviews&color=FF570A)](https://www.coderabbit.ai)
 
-### [⬇ Download](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) · [Microsoft Store](https://apps.microsoft.com/detail/9P2959VB9726) · [What's new](https://github.com/Rover1218/PixelPerch/releases/latest)
+### [⬇ Download](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) · [What's new](https://github.com/vortexdevworks/PixelPerch/releases/latest)
 
 ![Start opens from the dock, Search finds an app as it is typed, live windows glide past with Alt+Tab, and the island opens with music and a reminder](docs/pictures/film.webp)
 
@@ -44,7 +46,6 @@ in the place of the taskbar, and a Start, a Search and an Alt+Tab of its own.
 
 New in 1.4.2: **[Start, Search and Alt+Tab](#its-own-start-search-and-alttab)**. All three are off until you switch them on.
 
-<a href="https://discord.gg/wv94T8DtTW"><img src="docs/pictures/discord.png" alt="Join our Discord: get help, show your desktop, and build PixelPerch with us"></a>
 
 > **Free here on GitHub, forever.** The Microsoft Store version costs a one-time
 > **1.99 USD**. It is the same app with the same features and the same updates.
@@ -58,7 +59,7 @@ New in 1.4.2: **[Start, Search and Alt+Tab](#its-own-start-search-and-alttab)**.
 > security problems that are fixed since.
 >
 > **Updates come about once a week.** Issues and pull requests are looked at every
-> 7 days. The [latest release](https://github.com/Rover1218/PixelPerch/releases/latest)
+> 7 days. The [latest release](https://github.com/vortexdevworks/PixelPerch/releases/latest)
 > is always the main, stable one.
 
 ## Contents
@@ -76,9 +77,9 @@ has its own settings.
 
 | Your PC | What to take |
 |---|---|
-| Windows 11 | the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
-| Windows 11 on ARM (Snapdragon) | [PixelPerch-Setup-arm64.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe) |
-| Windows 10, version 2004 or later | the same two: the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
+| Windows 11 | the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
+| Windows 11 on ARM (Snapdragon) | [PixelPerch-Setup-arm64.exe](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe) |
+| Windows 10, version 2004 or later | the same two: the Microsoft Store, or [PixelPerch-Setup.exe](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup.exe) |
 
 <details>
 <summary><b>What is different on Windows 10 and ARM64?</b></summary>
@@ -102,8 +103,8 @@ it up to date.
 ### With the setup file (free)
 
 1. Download
-   [PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)
-   (on ARM: [PixelPerch-Setup-arm64.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe))
+   [PixelPerch-Setup.exe](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)
+   (on ARM: [PixelPerch-Setup-arm64.exe](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-Setup-arm64.exe))
    and open it.
 2. Windows may say "Windows protected your PC", because the file isn't signed
    with a paid certificate. Click **More info**, then **Run anyway**.
@@ -138,8 +139,8 @@ altogether, as it does with most small unsigned apps.
 ### Portable, without installing
 
 Download
-[PixelPerch-portable-x64.zip](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-portable-x64.zip)
-(on ARM: [PixelPerch-portable-arm64.zip](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-portable-arm64.zip)),
+[PixelPerch-portable-x64.zip](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-portable-x64.zip)
+(on ARM: [PixelPerch-portable-arm64.zip](https://github.com/vortexdevworks/PixelPerch/releases/latest/download/PixelPerch-portable-arm64.zip)),
 unzip it anywhere and open `pixelperch.exe` inside. It is the same app: its
 settings stay in a `data` folder beside it, and updates replace it where it is.
 
@@ -429,7 +430,7 @@ portable copy up to 1.3.0. Update, then click **Set up** once more.
 **Does it work on Windows 10 or ARM?** Yes, since 1.4.0: see [Install](#install).
 
 **Something is wrong.**
-[Open an issue](https://github.com/Rover1218/PixelPerch/issues) and say what
+[Open an issue](https://github.com/vortexdevworks/PixelPerch/issues) and say what
 you did, what happened, and your Windows version.
 
 ## Build it yourself
@@ -437,7 +438,7 @@ you did, what happened, and your Windows version.
 You need [Rust](https://rustup.rs) with the Visual Studio C++ build tools.
 
 ```powershell
-git clone https://github.com/Rover1218/PixelPerch
+git clone https://github.com/vortexdevworks/PixelPerch
 cd PixelPerch
 cargo test
 cargo build --release
@@ -449,11 +450,10 @@ it is the setup. How the code is put together and how releases are made is in
 
 ## Contributing
 
-Want to help? Thank you! Come and talk to us on [Discord](https://discord.gg/wv94T8DtTW), about PixelPerch and
 new projects too. No plugins, and please ask before you build a new tab: we'll
 usually say no. Here is how it works:
 
-1. Pick an [open issue](https://github.com/Rover1218/PixelPerch/issues), or
+1. Pick an [open issue](https://github.com/vortexdevworks/PixelPerch/issues), or
    open one first if yours isn't there.
 2. Open a pull request that names it (`Fixes #123`).
    [CodeRabbit](https://www.coderabbit.ai), an AI reviewer that is free for open

@@ -1,7 +1,7 @@
 ﻿; PixelPerch kurulumu. Inno Setup 7.1.1+
 [Setup]
 AppName=PixelPerch
-AppVersion=1.0.0
+AppVersion=1.4.3
 AppPublisher=vortexdevworks
 DefaultDirName={autopf}\PixelPerch
 PrivilegesRequired=admin
@@ -11,7 +11,7 @@ ArchitecturesInstallIn64BitMode=x64compatible
 UninstallDisplayIcon={app}\pixelperch.exe
 DisableProgramGroupPage=yes
 DisableWelcomePage=no
-LicenseFile=..\LICENSE
+;LicenseFile=..\LICENSE
 OutputDir=output
 OutputBaseFilename=setup
 Compression=lzma2/ultra64
@@ -275,7 +275,7 @@ Name: "{app}\data"; Permissions: users-modify
 ; Kurulum penceresinin basligi ve gorev cubugu icin; diske kurulmaz.
 Source: "innosetup.ico"; Flags: dontcopy
 Source: "..\app\pixelperch.exe"; DestDir: "{app}"; Flags: ignoreversion
-Source: "..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"
+;Source: "..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"
 Source: "..\res\pixelperch.ico"; DestDir: "{app}"; Flags: ignoreversion
 
 [Icons]
@@ -482,4 +482,3 @@ begin
   if FindWindowByClassName('Shell_TrayWnd') = 0 then
     Exec(ExpandConstant('{win}\explorer.exe'), '', '', SW_SHOWNORMAL, ewNoWait, Code);
 end;
-

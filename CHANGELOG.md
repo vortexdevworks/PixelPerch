@@ -2,6 +2,10 @@
 
 What changed in each version of PixelPerch, newest first: the notes of each release on GitHub. The app shows them in Settings, Data & about, What's new.
 
+# 1.4.4 (2027-01-01)
+
+Ilk surumum
+
 # 1.4.3 (2027-01-01)
 
 Surum 1.4.3
